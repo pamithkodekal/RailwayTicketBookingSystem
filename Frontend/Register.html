@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="StyleSheet" href="Style.css">
+</head>
+
+<body>
+    <form class="RegisterPage">
+
+       
+        <h2>Create Account</h2>
+
+        <div>
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your Full Name" required>
+        </div>
+
+        <div>
+            <label for="age">Age</label>
+            <input type="number" id="age" name="age" placeholder="Enter your Age" min="1" max="120" required>
+        </div>
+
+        <div>
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender" required>
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+                <option>Prefer not to say</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" required>
+        </div>
+
+        <div>
+            <label for="nationality">Nationality</label>
+            <input type="text" id="nationality" name="nationality" placeholder="Enter your Nationality" required>
+        </div>
+
+        <div class="disclaimer">
+            <strong>Disclaimer:</strong><br>
+            This registration form is part of a demonstration and educational project developed for learning and
+            portfolio purposes. Personal identification details such as Aadhaar Number, PAN Number, Passport Number,
+            Driving License Number, Voter ID, or other government-issued identifiers are intentionally not collected.
+            This approach helps protect user privacy, avoids unnecessary collection of sensitive personal data, and
+            ensures compliance with responsible software development practices for a non-commercial prototype. No real
+            railway reservations are processed through this system.
+        </div>
+
+        <button type="submit">Register</button>
+        
+
+    </form>
+
+</body>
+
+</html>

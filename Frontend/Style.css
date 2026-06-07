@@ -1,0 +1,694 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* =========================
+ROOT VARIABLES
+========================= */
+
+:root{
+
+ 
+--primary-blue:#1E40AF;
+--secondary-blue:#3B82F6;
+--accent-orange:#F97316;
+
+--bg:#F8FAFC;
+--card-bg:#FFFFFF;
+
+--text-primary:#0F172A;
+--text-secondary:#64748B;
+
+--success:#22C55E;
+--error:#EF4444;
+
+--radius-sm:12px;
+--radius-md:16px;
+--radius-lg:20px;
+
+--shadow-sm:0 4px 10px rgba(15,23,42,0.08);
+--shadow-md:0 10px 25px rgba(15,23,42,0.12);
+--shadow-lg:0 20px 40px rgba(15,23,42,0.15);
+
+--transition:all 0.3s ease;
+ 
+
+}
+
+/* =========================
+GLOBAL RESET
+========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter',sans-serif;
+color:var(--text-primary);
+background:
+linear-gradient(
+rgba(30,64,175,0.75),
+rgba(59,130,246,0.65)
+),
+url("../Elements/Background.png");
+
+ 
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+min-height:100vh;
+ 
+
+}
+
+/* =========================
+TYPOGRAPHY
+========================= */
+
+h1{
+font-size:3.5rem;
+font-weight:800;
+line-height:1.1;
+}
+
+h2{
+font-size:2rem;
+font-weight:700;
+}
+
+h3{
+font-size:1.5rem;
+font-weight:600;
+}
+
+p{
+color:var(--text-secondary);
+line-height:1.7;
+}
+
+/* =========================
+SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-track{
+background:#e2e8f0;
+}
+
+::-webkit-scrollbar-thumb{
+background:var(--primary-blue);
+border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+background:var(--secondary-blue);
+}
+
+/* =========================
+NAVBAR
+========================= */
+
+.Layout{
+
+ 
+position:sticky;
+top:0;
+z-index:1000;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:18px 40px;
+
+background:rgba(255,255,255,0.78);
+backdrop-filter:blur(18px);
+
+border-bottom:1px solid rgba(255,255,255,0.3);
+
+box-shadow:
+0 8px 24px rgba(15,23,42,0.08);
+ 
+
+}
+
+.left,
+.right{
+display:flex;
+align-items:center;
+gap:18px;
+}
+
+.left img{
+height:65px;
+width:auto;
+transition:var(--transition);
+}
+
+.left img:hover{
+transform:scale(1.05);
+}
+
+.right a{
+
+ 
+text-decoration:none;
+color:var(--text-primary);
+font-weight:600;
+
+position:relative;
+
+transition:var(--transition);
+ 
+
+}
+
+.right a::after{
+
+ 
+content:"";
+position:absolute;
+
+left:0;
+bottom:-5px;
+
+width:0;
+height:2px;
+
+background:var(--accent-orange);
+
+transition:0.3s;
+ 
+
+}
+
+.right a:hover::after{
+width:100%;
+}
+
+/* =========================
+BUTTONS
+========================= */
+
+button,
+.btn{
+
+ 
+cursor:pointer;
+
+border:none;
+
+border-radius:999px;
+
+padding:12px 24px;
+
+font-weight:600;
+
+transition:var(--transition);
+ 
+
+}
+
+button{
+
+ 
+background:var(--accent-orange);
+color:white;
+
+box-shadow:
+0 10px 25px rgba(249,115,22,0.35);
+ 
+
+}
+
+button:hover{
+
+ 
+transform:
+translateY(-3px)
+scale(1.03);
+
+box-shadow:
+0 16px 30px rgba(249,115,22,0.45);
+ 
+
+}
+
+button:active{
+transform:scale(0.97);
+}
+
+/* =========================
+INTRO SECTION
+========================= */
+
+.Intro{
+
+ 
+max-width:900px;
+
+margin:70px auto;
+
+padding:50px;
+
+text-align:center;
+
+color:white;
+
+display:flex;
+flex-direction:column;
+gap:20px;
+
+animation:fadeUp 0.8s ease;
+ 
+
+}
+
+.Intro h1{
+text-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.Intro p{
+color:#e2e8f0;
+font-size:1.1rem;
+}
+
+/* =========================
+TRAIN CARDS
+========================= */
+
+.train-cards{
+
+ 
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+
+padding:30px;
+ 
+
+}
+
+.train-cards img{
+
+ 
+width:260px;
+height:170px;
+
+object-fit:cover;
+
+border-radius:16px;
+
+transition:var(--transition);
+
+box-shadow:var(--shadow-md);
+ 
+
+}
+
+.train-cards img:hover{
+
+ 
+transform:
+translateY(-8px)
+scale(1.03);
+
+box-shadow:var(--shadow-lg);
+ 
+
+}
+
+/* =========================
+LOGIN CARD
+========================= */
+
+.LoginPage{
+
+ 
+width:420px;
+
+margin:120px auto;
+
+padding:35px;
+
+display:flex;
+flex-direction:column;
+gap:18px;
+
+background:rgba(255,255,255,0.85);
+
+backdrop-filter:blur(18px);
+
+border-radius:20px;
+
+box-shadow:
+0 20px 50px rgba(15,23,42,0.2);
+
+animation:fadeUp 0.7s ease;
+ 
+
+}
+
+.LoginPage input{
+
+ 
+width:100%;
+
+padding:14px;
+
+border-radius:14px;
+
+border:1px solid #cbd5e1;
+
+transition:var(--transition);
+ 
+
+}
+
+.LoginPage input:focus{
+
+ 
+outline:none;
+
+border-color:var(--secondary-blue);
+
+box-shadow:
+0 0 0 4px rgba(59,130,246,0.15);
+ 
+
+}
+
+/* =========================
+REGISTER CARD
+========================= */
+
+.RegisterPage{
+
+ 
+width:550px;
+
+margin:60px auto;
+
+padding:35px;
+
+background:rgba(255,255,255,0.88);
+
+backdrop-filter:blur(18px);
+
+border-radius:20px;
+
+display:flex;
+flex-direction:column;
+gap:18px;
+
+box-shadow:
+0 20px 50px rgba(15,23,42,0.2);
+
+animation:fadeUp 0.8s ease;
+ 
+
+}
+
+.RegisterPage input,
+.RegisterPage select{
+
+ 
+width:100%;
+
+padding:14px;
+
+border-radius:14px;
+
+border:1px solid #cbd5e1;
+
+transition:var(--transition);
+ 
+
+}
+
+.RegisterPage input:focus,
+.RegisterPage select:focus{
+
+ 
+outline:none;
+
+border-color:var(--secondary-blue);
+
+box-shadow:
+0 0 0 4px rgba(59,130,246,0.15);
+ 
+
+}
+
+.disclaimer{
+
+ 
+background:#FFF7ED;
+
+border-left:4px solid var(--accent-orange);
+
+color:#7c2d12;
+
+padding:15px;
+
+border-radius:12px;
+
+font-size:13px;
+
+line-height:1.6;
+ 
+
+}
+
+/* =========================
+BOOKING FORM
+========================= */
+
+form{
+
+ 
+width:min(700px,90%);
+
+margin:60px auto;
+
+padding:35px;
+
+background:rgba(255,255,255,0.85);
+
+backdrop-filter:blur(20px);
+
+border-radius:20px;
+
+box-shadow:
+0 20px 50px rgba(15,23,42,0.15);
+
+display:flex;
+flex-direction:column;
+
+gap:15px;
+ 
+
+}
+
+form label{
+
+ 
+font-weight:600;
+ 
+
+}
+
+form input,
+form select{
+
+ 
+width:100%;
+
+padding:14px;
+
+border-radius:14px;
+
+border:1px solid #cbd5e1;
+
+transition:var(--transition);
+ 
+
+}
+
+form input:focus,
+form select:focus{
+
+ 
+outline:none;
+
+border-color:var(--secondary-blue);
+
+box-shadow:
+0 0 0 4px rgba(59,130,246,0.15);
+ 
+
+}
+
+/* =========================
+TABLES
+========================= */
+
+table{
+
+ 
+width:90%;
+
+margin:40px auto;
+
+border-collapse:collapse;
+
+overflow:hidden;
+
+background:white;
+
+border-radius:16px;
+
+box-shadow:var(--shadow-md);
+ 
+
+}
+
+th{
+
+ 
+background:var(--primary-blue);
+
+color:white;
+
+padding:18px;
+ 
+
+}
+
+td{
+
+
+padding:16px;
+
+border-bottom:1px solid #e2e8f0;
+
+
+}
+
+tr:hover
+
+/* =========================
+HEADER
+========================= */
+
+.TicketHeader{
+
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:20px 40px;
+
+background:rgba(255,255,255,0.8);
+
+backdrop-filter:blur(16px);
+
+box-shadow:var(--shadow-sm);
+
+
+}
+
+/* =========================
+FOOTER
+========================= */
+
+footer{
+
+
+background:var(--primary-blue);
+
+color:white;
+
+padding:50px 30px;
+
+margin-top:60px;
+
+
+}
+
+footer p{
+color:#cbd5e1;
+}
+
+/* =========================
+ANIMATIONS
+========================= */
+
+@keyframes fadeUp{
+
+
+from{
+    opacity:0;
+    transform:translateY(40px);
+}
+
+to{
+    opacity:1;
+    transform:translateY(0);
+}
+ 
+
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+ 
+.Layout{
+    flex-direction:column;
+    gap:15px;
+    padding:20px;
+}
+
+.right{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.LoginPage,
+.RegisterPage{
+    width:90%;
+}
+
+.train-cards img{
+    width:100%;
+    max-width:320px;
+}
+
+h1{
+    font-size:2.2rem;
+}
+
+.TicketHeader{
+    flex-direction:column;
+    gap:15px;
+    text-align:center;
+}
+
+
+}

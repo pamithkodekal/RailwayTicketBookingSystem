@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Booking</title>
+    <link rel="StyleSheet" href="Style.css">
+</head>
+
+<body>
+    <header class="TicketHeader">
+
+        <div class="left">
+            <img src="/Elements/TicketLogo.png" alt="Leonexa Logo" width="100px">
+        </div>
+
+        <div class="right">
+            <strong>Welcome to Leonexa Railway Ticket Booking System</strong>
+        </div>
+        
+
+    </header>
+    <main>
+      <form class="BookingForm">
+
+    <label for="from">From</label>
+    <input type="text"
+           id="from"
+           name="from"
+           list="stations"
+           placeholder="Enter Departure Station"
+           required>
+
+    <label for="to">To</label>
+    <input type="text"
+           id="to"
+           name="to"
+           list="stations"
+           placeholder="Enter Destination Station"
+           required>
+
+    <datalist id="stations">
+        <option value="Pune Junction">
+        <option value="Mumbai Central">
+        <option value="New Delhi">
+        <option value="Bengaluru City">
+        <option value="Chennai Central">
+        <option value="Hyderabad Deccan">
+        <option value="Ahmedabad Junction">
+    </datalist>
+
+    <label for="doj">Date of Journey</label>
+    <input type="date"
+           id="doj"
+           name="doj"
+           required>
+
+    <label for="adults">Number of Adults</label>
+    <input type="number"
+           id="adults"
+           name="adults"
+           min="1"
+           max="10"
+           value="1"
+           required>
+
+    <label for="child">Number of Children</label>
+    <input type="number"
+           id="child"
+           name="child"
+           min="0"
+           max="10"
+           value="0"
+           required>
+
+    <button type="submit">Search Trains</button>
+
+</form>
+
+<table>
+
+</table>
+    </main>
+</body>
+
+</html>
