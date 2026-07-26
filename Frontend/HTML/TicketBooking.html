@@ -22,7 +22,7 @@
 
     </header>
     <main>
-      <form class="BookingForm">
+      <form class="BookingForm" onsubmit="Search(event)">
 
     <label for="from">From</label>
     <input type="text"
@@ -74,13 +74,25 @@
            value="0"
            required>
 
-    <button type="submit">Search Trains</button>
+    <button  type="submit">Search Trains</button>
+    <p id = "Error"></p>
+    <h3 id = "Available"></h3>
 
 </form>
 
-<table>
+ <table id="Trains"  border="1" cellspacing="0" cellpadding="10">
+            <thead>
+                <tr>
+                    <th>Train No</th>
+                    <th>Train Name</th>
+                    <th>Available Seats</th>
+                </tr>
+            </thead>
 
-</table>
+            <tbody id="TrainBody">
+                <!-- JavaScript will insert train rows here -->
+            </tbody>
+        </table>
     </main>
     <script src="/Frontend/JavaScript/script.js"></script>
 </body>
